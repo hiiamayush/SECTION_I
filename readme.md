@@ -138,7 +138,8 @@ If you like this project:
 ### 🎉 Happy Contributing!
 
 Open source grows because of people like **you** ❤️
-This is ayush kumar yes i am teaching in I
+This is ayush kumar yes i am teaching in I.
+sir teaches very well and he is very good 😁
 
 
 
